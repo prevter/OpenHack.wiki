@@ -125,7 +125,7 @@ Creates a new UI window with the specified title and draw callback.
 openhack::createWindow("My Custom Window", []() {
     openhack::ui::label("Hello, World!");
     if (openhack::ui::button("My Button")) {
-        FLAlertLayer::create(nullptr, "Button Clicked", "OK", nullptr, 0);
+        FLAlertLayer::create("Hi!", "You've pressed the button!", "OK")->show();
     }
     // You can use any other UI functions here...
 });
