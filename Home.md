@@ -49,3 +49,5 @@ Then just include it in your project like this:
 #define OPENHACK_OPTIONAL // This flag will include the API with dynamic symbol loading
 #include "path/to/openhack.hpp"
 ```
+
+You can now proceed to the [API Reference](https://github.com/Prevter/OpenHack/wiki/API-Reference) section to learn about which functions can be used.
