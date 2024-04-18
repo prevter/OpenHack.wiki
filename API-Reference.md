@@ -1,6 +1,8 @@
 The API is a simple set of functions that you can use to interact with OpenHack.
 Here is a list of all available functions:
 
+## Base functions
+
 ### `bool openhack::isLoaded()`*
 Returns `true` if OpenHack is loaded and the API is available.
 > [!NOTE] 
@@ -32,7 +34,7 @@ if (openhack::getSetting("level.noclip")) {
 }
 ```
 
-### UI Functions
+## UI Functions
 The following functions are used to use the OpenHack UI system to create custom windows and buttons.
 
 ### `void openhack::ui::label(char const* text)`
