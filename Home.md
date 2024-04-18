@@ -36,14 +36,14 @@ To include the API in your mod, add the following to your `mod.json` (replace '2
 
 #### 2. Use dynamic symbol loading
 You can use the API without adding it as a dependency by using dynamic symbol loading.  
-All you have to do is simply include the [header file](api/openhack.hpp) in your project (if you have Geode CLI installed, it will automatically include the header file for you).
+All you have to do is simply include the [header file](https://github.com/Prevter/OpenHack/blob/lemonade/api/openhack.hpp) in your project (if you have Geode CLI installed, it will automatically include the header file for you).
 ```cpp
 #define OPENHACK_OPTIONAL // This flag will include the API without adding it as a dependency
 #include <prevter.openhack/api/openhack.hpp>
 ```
 
 ### Standalone
-If you don't want to use Geode, you can download the API [header file](api/openhack.hpp) and include it in your project manually.
+If you don't want to use Geode, you can download the API [header file](https://github.com/Prevter/OpenHack/blob/lemonade/api/openhack.hpp) and include it in your project manually.
 Then just include it in your project like this:
 ```cpp
 #define OPENHACK_OPTIONAL // This flag will include the API with dynamic symbol loading
